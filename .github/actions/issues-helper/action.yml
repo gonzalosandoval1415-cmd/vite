@@ -1,4 +1,4 @@
-name: Issues Helper
+gsname: Issues Helper
 description: Add labels, create comments, close stale issues, or lock inactive closed issues by label.
 inputs:
   actions:
